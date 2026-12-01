@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DLC — District Law: Chaos | SL Game (Slise Games)</title>
+  <style>
+    :root {
+      --bg: #070908;
+      --card: #0e1310;
+      --border: #1b2a21;
+      --accent: #10b981;
+      --accent-glow: rgba(16, 185, 129, 0.35);
+      --text: #e5ece8;
+      --muted: #8b9e93;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 50% 0%, #0d1f17 0%, var(--bg) 60%);
+      color: var(--text);
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    header {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+    }
+    .studio-badge {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      font-size: 1.05rem;
+    }
+    .studio-tag {
+      background: var(--accent);
+      color: #03140c;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-weight: 900;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 0.95rem;
+      transition: 0.2s;
+    }
+    nav a:hover { color: var(--accent); }
+    .hero {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 70px 20px 50px;
+      text-align: center;
+    }
+    .pill {
+      display: inline-block;
+      padding: 6px 14px;
+      border: 1px solid var(--border);
+      background: rgba(16, 185, 129, 0.08);
+      color: var(--accent);
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+    h1 {
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      font-weight: 900;
+      letter-spacing: -1px;
+      margin-bottom: 14px;
+      text-shadow: 0 0 30px var(--accent-glow);
+    }
+    h1 span { color: var(--accent); }
+    .subtitle {
+      max-width: 680px;
+      margin: 0 auto 34px;
+      color: var(--muted);
+      font-size: 1.15rem;
+    }
+    .buttons {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      text-decoration: none;
+      border: none;
+      transition: 0.2s;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #03140c;
+      box-shadow: 0 0 25px var(--accent-glow);
+    }
+    .btn-primary:hover { transform: translateY(-2px); filter: brightness(1.1); }
+    .btn-outline {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+    .section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+    .card h3 {
+      color: var(--accent);
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .status-bar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-top: 20px;
+    }
+    .progress-wrap {
+      background: #060807;
+      border-radius: 999px;
+      height: 14px;
+      overflow: hidden;
+      margin: 14px 0 8px;
+      border: 1px solid var(--border);
+    }
+    .progress-fill {
+      background: linear-gradient(90deg, #059669, var(--accent));
+      width: 28%;
+      height: 100%;
+      box-shadow: 0 0 15px var(--accent-glow);
+    }
+    footer {
+      max-width: 1100px;
+      margin: 40px auto 0;
+      padding: 24px 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="studio-badge">
+      <span class="studio-tag">SL</span>
+      <span>SL GAME <small style="color: var(--muted); font-weight: 500;">(Slise Games)</small></span>
+    </div>
+    <nav>
+      <a href="#about">Об игре</a>
+      <a href="#progress">Разработка</a>
+      <a href="#download">Скачать</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="pill">Unreal Engine 5 • Open World Action</div>
+      <h1>DLC: <span>District Law: Chaos</span></h1>
+      <p class="subtitle">
+        Закон района: Хаос. Открытый мегаполис без правил, уличные разборки, тачки и полная свобода действий. Официальный проект студии <strong>SL Game (Slise Games)</strong>.
+      </p>
+      <div class="buttons" id="download">
+        <button class="btn btn-primary" onclick="downloadShortcut()">Скачать ярлык сайта (.url)</button>
+        <a href="#progress" class="btn btn-outline">Статус альфа-версии</a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="grid">
+        <div class="card">
+          <h3>Открытый город</h3>
+          <p>Масштабные кварталы, трассы, небоскрёбы и переулки, созданные на движке Unreal Engine 5.3.</p>
+        </div>
+        <div class="card">
+          <h3>Закон района</h3>
+          <p>Свободное перемещение пешком и на транспорте, стычки на улицах и атмосфера криминального города.</p>
+        </div>
+        <div class="card">
+          <h3>Студия SL Game</h3>
+          <p>Независимая разработка от Slise Games — следи за обновлениями билдов и новыми районами прямо здесь.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="progress">
+      <div class="status-bar">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <strong>Текущий этап разработки: Pre-Alpha v0.2</strong>
+          <span style="color: var(--accent); font-weight: 700;">28% готово</span>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-fill"></div>
+        </div>
+        <p style="color: var(--muted); font-size: 0.92rem;">
+          Готово: базовый открытый мир (4×4 км), кастомный персонаж и система передвижения. В работе: застройка центрального района города и транспорт.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>© 2026 <strong>SL Game (Slise Games)</strong>. Все права защищены.</div>
+    <div>DLC: District Law: Chaos</div>
+  </footer>
+
+  <script>
+    function downloadShortcut() {
+      const content = "[InternetShortcut]\r\nURL=https://github.io\r\n";
+      const blob = new Blob([content], { type: "text/plain" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "DLC - District Law Chaos.url";
+      a.click();
+    }
+  </script>
+</body>
+</html>
